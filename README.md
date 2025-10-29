@@ -24,6 +24,32 @@
  ## 📖 My E-learning platform database <a name="about-project"></a>
 This project models an e-learning platform's backend database. It focuses on students, courses, and course enrollments, enabling core functionalities like course tracking and student engagement tracking. Additionally, we demonstrate R-based data analysis of student activity and course popularity.
 
+
+supabase-db-with-react-project
+React Logo     Supabase Logo
+
+## 🚀 Getting Started
+
+1. Clone this repo (or copy files into a new folder):
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/supabase-react-auth.git
+   cd supabase-react-auth
+Install dependencies:
+
+npm install
+Add your Supabase project URL + anon key in:
+
+src/supabaseClient.js
+Run the app:
+
+npm start
+🛠 Features
+Sign up new users
+Log in with email + password
+Log out
+Session tracking repo layout:
+
+
 ## 🛠 Built With <a name="built-with"></a>
 Tech Stack
 <details>   <summary>Database & Hosting</summary>   <ul>     <li><a href="">Supabase (PostgreSQL)</a> – backend database for tables, data storage, and queries</li>   </ul> </details>
