@@ -3,7 +3,6 @@
 #  E-learning platform Database.
 
 
-
 # 📗 Table of Contents
 
 * [📖 About the Project](#about-project)
