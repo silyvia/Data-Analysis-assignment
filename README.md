@@ -28,7 +28,16 @@ This project models an e-learning platform's backend database. It focuses on stu
 supabase-db-with-react-project
 React Logo     Supabase Logo
 
-## 🚀 Getting Started
+## 🚀 Getting Started <a name="getting-started"></a>
+Prerequisites
+Supabase account
+
+## Posit / RStudio
+
+## R packages: DBI, dplyr, ggplot2
+
+## Setup
+Clone the repository:
 
 1. Clone this repo (or copy files into a new folder):
    ```bash
@@ -109,15 +118,7 @@ Outcome after establishing conne
 ## 📊 R Data Analysis <a name="r-data-analysis"></a>
 <details> <summary>Click to expand full R analysis code</summary>
 
-</details>
 
-Most Enrolled Courses
-
-
-Most Active Students
-
-
-Course Category Popularity Chart
 
 <p align="right"><a href="#about-project">back to top</a></p>
 
