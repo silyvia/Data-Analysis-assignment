@@ -116,11 +116,16 @@ Outcome after establishing conne
 <p align="right"><a href="#about-project">back to top</a></p>
 
 ## 📊 R Data Analysis <a name="r-data-analysis"></a>
-<details> <summary>Click to expand full R analysis code</summary>
 
 
+![Screenshot_2025-10-29-23-32-43-605_com whatsapp-edit](https://github.com/user-attachments/assets/95d2cb47-7316-43c2-8201-4bbe503d2c68)
 
-<p align="right"><a href="#about-project">back to top</a></p>
+
+![Screenshot_2025-10-29-23-20-31-665_com android chrome](https://github.com/user-attachments/assets/a1e002cd-b32a-46b6-99e0-665e10982414)
+
+
+![Screenshot_2025-10-29-16-05-14-729_com android chrome](https://github.com/user-attachments/assets/57f8c60d-7593-44e1-abb1-8a60296e6836)
+
 
 ## 📖 Data Dictionary <a name="data-dictionary"></a>
  📖 Full Data Dictionary: [Check it here](https://github.com/SILYVIA -ONGWAE/Data-Tools/blob/test_branch/data_dictionary.md)
